@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>PERMATA UNIMED – OSN SMP Tapanuli Utara 2026</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Dokumentasi OSN SMP Kabupaten Tapanuli Utara 2026 oleh PERMATA UNIMED.">
+  <link rel="icon" href="logo.webp">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===== TOPBAR ===== -->
+  <div class="topbar">
+    <div class="topbar-in">
+      <span>📍 Tarutung, Tapanuli Utara</span>
+      <span class="hide-sm">✉️ halo@osn-taput-contoh.id</span>
+      <span class="hide-sm">📞 0812-0000-0000</span>
+      <button id="theme" class="theme" aria-label="Ganti tema">🌙</button>
+    </div>
+  </div>
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="header-in">
+      <a class="logo" href="#beranda">
+        <img src="logo.webp" alt="Logo PERMATA UNIMED">
+        <span>PERMATA <small>UNIMED</small></span>
+      </a>
+      <button id="menuBtn" class="menu-btn" aria-label="Buka menu">☰</button>
+      <nav id="nav"><a href="#beranda">Beranda</a><a href="#tentang">Tentang</a><a href="#katalog">Katalog</a><a href="#detail">Detail</a><a href="#galeri">Galeri</a><a href="#interaktif">Fitur Interaktif</a><a href="#kontak">Kontak &amp; Tim</a></nav>
+    </div>
+  </header>
+  <main>
+    <!-- 1. BERANDA -->
+    <section class="view" id="v-beranda">
+      <div class="hero">
+        <img class="big" src="logo.webp" alt="Logo PERMATA UNIMED"><br>
+        <span class="badge">✅ Kegiatan telah selesai · Arsip dokumentasi</span>
+        <h1>Olimpiade Siswa Nasional (OSN) SMP<br>Kabupaten Tapanuli Utara 2026</h1>
+        <p>Dokumentasi resmi kompetisi sains tingkat kabupaten untuk pelajar SMP/MTs se-Tapanuli Utara. Terima kasih kepada seluruh peserta, guru, juri, dan panitia.</p>
+        <a class="btn" href="#galeri">Lihat Galeri</a> <a class="btn alt" href="#katalog">Bidang Lomba</a>
+      </div>
+      <div class="grid" style="margin-top:16px">
+        <div class="card stat"><b>±1.500</b>Peserta SMP/MTs</div>
+        <div class="card stat"><b>4</b>Bidang lomba</div>
+        <div class="card stat"><b>Rp50 jt</b>Total hadiah</div>
+        <div class="card stat"><b>1</b>Kabupaten: Tapanuli Utara</div>
+      </div>
+      <h2 style="margin-top:28px">Rekap Pelaksanaan</h2>
+      <div class="grid">
+        <div class="card"><div class="ico">📝</div><h3>Pendaftaran</h3>Melalui sekolah masing-masing se-Tapanuli Utara.</div>
+        <div class="card"><div class="ico">🏫</div><h3>Penyisihan</h3>Ujian tertulis serentak di titik ujian kecamatan.</div>
+        <div class="card"><div class="ico">🏆</div><h3>Final</h3>Babak final dan penyerahan hadiah di Tarutung.</div>
+      </div>
+    </section>
+    <!-- 2. TENTANG -->
+    <section class="view" id="v-tentang">
+      <h2>Tentang Kegiatan</h2>
+      <div class="card">
+        <p>OSN SMP Tingkat Kabupaten Tapanuli Utara 2026 diselenggarakan oleh Persatuan Mahasiswa Tapanuli Utara Universitas Negeri Medan (PERMATA UNIMED) untuk menumbuhkan budaya berpikir ilmiah dan menemukan bibit unggul pelajar di daerah. Diikuti sekitar 1.500 siswa SMP/MTs.</p>
+        <p><i>Catatan: tanggal dan data pada situs ini masih contoh.</i></p>
+      </div>
+      <div class="grid" style="margin-top:14px">
+        <div class="card"><h3>🎯 Tujuan</h3>Mendorong minat sains pelajar dan memberi ruang berprestasi yang merata.</div>
+        <div class="card"><h3>👥 Peserta</h3>Siswa kelas VII–IX SMP/MTs di Kabupaten Tapanuli Utara.</div>
+        <div class="card"><h3>💰 Hadiah</h3>Total Rp50 juta untuk juara, juara umum sekolah, piala, dan sertifikat.</div>
+      </div>
+      <h2 style="margin-top:24px">Rincian Total Hadiah Rp50.000.000</h2>
+      <div class="card wrap">
+        <table>
+          <tr><th>Komponen</th><th>Rincian</th><th>Subtotal</th></tr>
+          <tr><td>Juara 1–3 per bidang</td><td>Rp3,5 jt / Rp2,5 jt / Rp1,5 jt × 4</td><td>Rp30.000.000</td></tr>
+          <tr><td>Juara harapan</td><td>3 orang × Rp500 rb × 4 bidang</td><td>Rp6.000.000</td></tr>
+          <tr><td>Juara umum sekolah</td><td>Rp6 jt / Rp4 jt / Rp2 jt</td><td>Rp12.000.000</td></tr>
+          <tr><td>Piala &amp; sertifikat</td><td>Seluruh pemenang</td><td>Rp2.000.000</td></tr>
+          <tr><th colspan="2">Total</th><th>Rp50.000.000</th></tr>
+        </table>
+      </div>
+    </section>
+    <!-- 3. KATALOG -->
+    <section class="view" id="v-katalog">
+      <h2>Katalog Bidang Lomba</h2>
+      <p class="muted">Empat bidang untuk jenjang SMP. Klik kartu untuk melihat detail.</p>
+      <div class="grid" id="cat"></div>
+    </section>
+    <!-- 4. DETAIL -->
+    <section class="view" id="v-detail"><div id="det"></div></section>
+    <!-- 5. GALERI -->
+    <section class="view" id="v-galeri">
+      <h2>Galeri Dokumentasi</h2>
+      <p class="muted">Klik untuk memperbesar. Ganti placeholder dengan foto asli.</p>
+      <div class="gal" id="gal"></div>
+    </section>
+    <!-- 6. FITUR INTERAKTIF -->
+    <section class="view" id="v-interaktif">
+      <h2>Fitur Interaktif: Coba Soal Olimpiade</h2>
+      <p class="muted">Empat soal contoh, satu dari tiap bidang.</p>
+      <div class="card" id="quiz" style="max-width:600px"></div>
+    </section>
+    <!-- 7. KONTAK & TIM -->
+    <section class="view" id="v-kontak">
+      <h2>Kontak &amp; Tim</h2>
+      <div class="tabs">
+        <div class="card">
+          <h3>Kritik, Saran &amp; Permintaan Dokumen</h3>
+          <input id="fn" placeholder="Nama lengkap">
+          <input id="fe" placeholder="Email">
+          <textarea id="fm" rows="4" placeholder="Pesan Anda"></textarea>
+          <button class="btn" id="send">Kirim</button>
+        </div>
+        <div class="card">
+          <h3>Sekretariat</h3>
+          <p>📍 Tarutung, Tapanuli Utara, Sumatera Utara<br>✉️ halo@osn-taput-contoh.id<br>📞 0812-0000-0000<br>🕘 Senin–Jumat, 09.00–16.00 WIB</p>
+        </div>
+      </div>
+      <h2 style="margin-top:24px">Tim Panitia</h2>
+      <div class="grid" id="team"></div>
+    </section>
+  </main>
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="ft-grid">
+      <div>
+        <div class="ft-brand"><img src="logo.webp" alt="Logo"><b>PERMATA UNIMED</b></div>
+        <p>Persatuan Mahasiswa Tapanuli Utara Universitas Negeri Medan. Situs dokumentasi OSN SMP Tapanuli Utara 2026.</p>
+      </div>
+      <div>
+        <h4>Menu Cepat</h4>
+        <ul><li><a href="#beranda">Beranda</a></li><li><a href="#tentang">Tentang</a></li><li><a href="#galeri">Galeri</a></li><li><a href="#kontak">Kontak &amp; Tim</a></li></ul>
+      </div>
+      <div>
+        <h4>Bidang Lomba</h4>
+        <ul id="ftBidang"></ul>
+      </div>
+      <div>
+        <h4>Hubungi Kami</h4>
+        <ul><li>📍 Tarutung, Tapanuli Utara</li><li>✉️ halo@osn-taput-contoh.id</li><li>📞 0812-0000-0000</li></ul>
+        <div class="social">
+          <a href="#kontak" data-s="Instagram">IG</a>
+          <a href="#kontak" data-s="YouTube">YT</a>
+          <a href="#kontak" data-s="TikTok">TT</a>
+        </div>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <span>© <span id="year">2026</span> PERMATA UNIMED · Seluruh hak cipta dilindungi</span>
+      <button id="toTop" class="totop">↑ Kembali ke atas</button>
+    </div>
+  </footer>
+  <div id="lb"><div id="lbc"></div></div>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
